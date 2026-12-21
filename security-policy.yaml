@@ -1,1 +1,10 @@
-
+policy:
+  fail_on:          # Hard gate
+    - severity: CRITICAL
+    - severity: HIGH
+  warn_on:          # Soft gate
+    - severity: MEDIUM
+    - severity: LOW
+  ignore:           # Exception, expires in 30 days
+    - cve_id: CVE-2020-8203
+      expires: 2027-01-20
