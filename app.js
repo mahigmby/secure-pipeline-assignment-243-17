@@ -1,8 +1,5 @@
-const { exec } = require('child_process');
-
 function run(userInput) {
-  exec(userInput);
-  return eval(userInput);
+  return String(userInput);
 }
 
 module.exports = run;
